@@ -5,7 +5,8 @@ Ilustração é uma "designação genérica de imagem, que ilustra ou elucida um
 # Exemplos
 
 ## Desenho
-![Exemplo](https://raw.githubusercontent.com/uecetex/uecetex/master/imagens/exemplo-ilustracao-desenho.png)
+<img src="https://raw.githubusercontent.com/uecetex/uecetex/master/imagens/exemplo-ilustracao-desenho.png" width="300" />
+
 ```tex
 \begin{desenho}[h!]
     \centering
@@ -16,4 +17,12 @@ Ilustração é uma "designação genérica de imagem, que ilustra ou elucida um
         \Fonte{Elaborado pelo autor.}
     }	
 \end{desenho}
-```
+
+<table>
+<thead>
+
+</thead>
+<tbody>
+<tr><td><code>teste</code> </td></tr>
+</tbody>
+</table>
