@@ -1,8 +1,4 @@
-# O que é
-
-Ilustração é uma "designação genérica de imagem, que ilustra ou elucida um texto" (ABNT, 2011, p. 3).
-
-São consideradas figuras:
+Ilustração é uma designação genérica de imagem, que ilustra ou elucida um texto. São consideradas figuras:
 
 * Desenho
 * Esquema
@@ -17,3 +13,4 @@ São consideradas figuras:
 * Figura
 * Imagem
 
+Clique no tipo de figura que você quer inserir para ver o código em latex que você deve utilizar
