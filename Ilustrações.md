@@ -6,8 +6,21 @@ Ilustração é uma "designação genérica de imagem, que ilustra ou elucida um
 
 | Ilustração  | Código |
 | ------------- | ------------- |
-| ![Exemplo](https://raw.githubusercontent.com/uecetex/uecetex/master/imagens/exemplo-ilustracao-desenho.png)
-  | \begin{desenho}[h!] \centering \caption{\label{des:example-1} Ut posuere, ex quis sagittis}	
+| ![Exemplo](https://raw.githubusercontent.com/uecetex/uecetex/master/imagens/exemplo-ilustracao-desenho.png) | 
+
+
+<table class="tg">
+  <tr>
+    <th>Ilustração</th>
+    <td>Código</th>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/uecetex/uecetex/master/imagens/exemplo-ilustracao-desenho.png"/></td>
+    <td>
+
+	\begin{desenho}[h!]
+		\centering
+		\caption{\label{des:example-1} Ut posuere, ex quis sagittis}	
 		\IBGEtab{}{
 			\includegraphics[width=5cm]{example-image-a}
 		}{
@@ -15,7 +28,6 @@ Ilustração é uma "designação genérica de imagem, que ilustra ou elucida um
 		}	
 	\end{desenho}
 
-  |
-| Content Cell  | Content Cell  |
-
-
+    </td>
+  </tr>
+</table>
