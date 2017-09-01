@@ -1,10 +1,10 @@
-## O que é
+# O que é
 
 Ilustração é uma "designação genérica de imagem, que ilustra ou elucida um texto" (ABNT, 2011, p. 3).
 
-## Exemplos
+# Exemplos
 
-# Desenho
+## Desenho
 ![Exemplo](https://raw.githubusercontent.com/uecetex/uecetex/master/imagens/exemplo-ilustracao-desenho.png)
 ```tex
 \begin{desenho}[h!]
