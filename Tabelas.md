@@ -1,3 +1,11 @@
+# O que é
+
+Tabela é uma forma não discursiva de apresentar informações, das quais o dado numérico (estatístico ou quantitativo) se destaca como informação central (formato aberto nas laterais), diferenciando-se do quadro, pois este é usado para dados descritivos e/ou nominais (formato fechado).
+
+Elaborada conforme a ordem em que as tabelas aparecem no texto, onde cada item deve ser acompanhado do respectivo nome que o designa e do número da página. Conforme a NBR 14724 (ABNT, 2011), as tabelas são regidas segundo a norma de apresentação tabular do IBGE (1993).
+
+# Exemplo
+
 ![](https://raw.githubusercontent.com/uecetex/uecetex/master/imagens/exemplo-ilustracao-tabela.png)
 
 ```tex
