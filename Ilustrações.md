@@ -14,3 +14,22 @@ Ilustração é uma designação genérica de imagem, que ilustra ou elucida um 
 * [Imagem](https://github.com/uecetex/uecetex/wiki/Imagem)
 
 *Clique no tipo de ilustração que você desenha inserir no seu texto para ver o código em latex que você deve utilizar.*
+
+# Lista de Ilustrações
+
+Segundo o manual da biblioteca, cada tipo de ilustração pode ter uma lista própria. No entanto, dependerá da quantidade de items. Você pode imprimir separadamente cada lista usando os seguintes comandos:
+
+```tex
+\imprimirListaDeDesenhos
+\imprimirListaDeEsquemas
+\imprimirListaDeFluxogramas
+\imprimirListaDeFotografias
+\imprimirListaDeGraficos
+\imprimirListaDeMapas
+\imprimirListaDeOrganogramas
+\imprimirListaDePlantas
+\imprimirListaDeRetratos
+\imprimirListaDeFiguras
+\imprimirListaDeImagens
+\imprimirListaDeFotos
+```
