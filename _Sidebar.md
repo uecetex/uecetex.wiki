@@ -15,5 +15,6 @@
   <li><a href="https://github.com/uecetex/uecetex/wiki/Retrato">Retrato</a></li>
   <li><a href="https://github.com/uecetex/uecetex/wiki/Figura">Figura</a></li>
   <li><a href="https://github.com/uecetex/uecetex/wiki/Imagem">Imagem</a></li>
+  <li><a href="https://github.com/uecetex/uecetex/wiki/Foto">Foto</a></li>
 </ul>
 </details>
