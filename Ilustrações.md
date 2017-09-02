@@ -36,13 +36,15 @@ Segundo o manual da biblioteca, cada tipo de ilustração pode ter uma lista pr�
 \imprimirListaDeImagens
 \imprimirListaDeFotos
 ```
-O documento fala também que se tiver um número pequeno de itens a serem listados, de vários tipos diferentes de ilustrações, deve-se escolher um título geral (LISTA DE ILUSTRAÇÕES). Para fazer isso, você deve usar o seguinte código e adaptar para o seu trabalho
+O documento fala também que se tiver um número pequeno de itens a serem listados, de vários tipos diferentes de ilustrações, deve-se escolher um título geral (LISTA DE ILUSTRAÇÕES). Para isso, você deve usar o seguinte código e adaptar para o seu trabalho
 
 ```tex
 \newcommand{\imprimirListaDeIlustracoes}{ %
     \renewcommand{\desenholistname}{Lista de Ilustra\c{c}\~oes}
     \renewcommand{\fotolistname}{}
-
     \listofdesenhos
     \listoffotos
+    \pagebreak
+}
 ```
+Primeiro você deve apagar o nome das listas e deixar somente o nome da ilustração mais acima. Depois você deve chamar o comando para imprimir as listas
