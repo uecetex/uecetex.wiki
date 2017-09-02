@@ -14,6 +14,7 @@ Ilustração é uma designação genérica de imagem, que ilustra ou elucida um 
 * [Retrato](https://github.com/uecetex/uecetex/wiki/Retrato)
 * [Figura](https://github.com/uecetex/uecetex/wiki/Figura)
 * [Imagem](https://github.com/uecetex/uecetex/wiki/Imagem)
+* [Foto](https://github.com/uecetex/uecetex/wiki/Foto)
 
 *Clique no tipo de ilustração que você desenha inserir no seu texto para ver o código em latex que você deve utilizar.*
 
