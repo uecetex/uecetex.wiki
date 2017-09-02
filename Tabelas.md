@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/uecetex/uecetex/master/imagens/exemplo-ilustracao-quadro.png)
+![](https://raw.githubusercontent.com/uecetex/uecetex/master/imagens/exemplo-ilustracao-tabela.png)
 
 ```tex
 \begin{table}[h!]
