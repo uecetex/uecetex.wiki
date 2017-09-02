@@ -47,4 +47,8 @@ O documento fala também que se tiver um número pequeno de itens a serem listad
     \pagebreak
 }
 ```
-Primeiro você deve apagar o nome das listas e deixar somente o nome da ilustração mais acima. Depois você deve chamar o comando para imprimir as listas
+Primeiro você deve apagar o nome das listas e deixar somente o nome da ilustração mais acima. Depois você deve chamar o comando para imprimir as listas:
+
+```tex
+\imprimirListaDeIlustracoes
+```
