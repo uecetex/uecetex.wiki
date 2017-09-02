@@ -4,6 +4,8 @@ Tabela é uma forma não discursiva de apresentar informações, das quais o dad
 
 Elaborada conforme a ordem em que as tabelas aparecem no texto, onde cada item deve ser acompanhado do respectivo nome que o designa e do número da página. Conforme a NBR 14724 (ABNT, 2011), as tabelas são regidas segundo a norma de apresentação tabular do IBGE (1993).
 
+Se você quer adicionar um quadro, <a href="https://github.com/uecetex/uecetex/wiki/Quadro">acesse aqui</a>.
+
 # Exemplo
 
 ![](https://raw.githubusercontent.com/uecetex/uecetex/master/imagens/exemplo-ilustracao-tabela.png)
